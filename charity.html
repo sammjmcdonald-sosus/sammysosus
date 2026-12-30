@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Charity | SAMMY SOSUS</title>
+
+  <style>
+    :root {
+      --cubs-blue: #0E3386;
+      --cubs-red: #CC3433;
+      --white: #FFFFFF;
+      --muted: #C6D3ED;
+      --track: #071D4F;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--cubs-blue);
+      color: var(--white);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    header {
+      padding: 24px 16px;
+      text-align: center;
+      border-bottom: 2px solid var(--cubs-red);
+    }
+
+    .brand {
+      margin: 0;
+      font-family: Impact, Haettenschweiler,
+        "Arial Narrow Bold", sans-serif;
+      font-size: clamp(27px, 5vw, 42px);
+      letter-spacing: 3px;
+    }
+
+    .brand span {
+      color: var(--cubs-red);
+      -webkit-text-stroke: 1px var(--white);
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 14px;
+      color: var(--white);
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .back-link:hover {
+      color: var(--cubs-red);
+    }
+
+    main {
+      width: min(100% - 32px, 780px);
+      margin: 0 auto;
+      padding: 45px 0 70px;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: #FF7777;
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      margin: 0;
+      font-family: Impact, Haettenschweiler,
+        "Arial Narrow Bold", sans-serif;
+      font-size: clamp(38px, 8vw, 58px);
+      font-weight: normal;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .subtitle {
+      margin: 12px 0 22px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    /* JOCKEY SILKS PANEL */
+
+    .silks-card {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      padding: 26px 24px;
+      margin-top: 28px;
+      background: rgba(0, 0, 0, 0.13);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: 3px;
+    }
+
+    .silks {
+      display: block;
+      flex-shrink: 0;
+      width: 200px;
+      height: auto;
+    }
+
+    .raised-label {
+      margin: 0;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .raised-amount {
+      margin: 6px 0 8px;
+      font-family: Impact, Haettenschweiler,
+        "Arial Narrow Bold", sans-serif;
+      font-size: clamp(64px, 15vw, 104px);
+      line-height: 1;
+      letter-spacing: 2px;
+    }
+
+    .raised-event {
+      margin: 0;
+      font-size: 14px;
+      font-weight: bold;
+      line-height: 1.5;
+    }
+
+    /* RACETRACK RAIL */
+
+    .rail {
+      height: 26px;
+      margin: 34px 0 30px;
+      border-top: 5px solid var(--white);
+      background: repeating-linear-gradient(
+        90deg,
+        transparent 0 38px,
+        var(--white) 38px 42px,
+        transparent 42px 80px
+      );
+    }
+
+    .story p {
+      margin: 0 0 18px;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    .story a {
+      color: var(--white);
+    }
+
+    .story a:hover {
+      color: #FF7777;
+    }
+
+    .story .donate-link {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 14px 18px;
+      background: var(--cubs-red);
+      border: 1px solid var(--white);
+      border-radius: 3px;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-decoration: none;
+    }
+
+    .story .donate-link:hover {
+      background: var(--white);
+      color: var(--cubs-blue);
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--white);
+      outline-offset: 4px;
+    }
+
+    footer {
+      padding: 24px 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-align: center;
+    }
+
+    @media (max-width: 420px) {
+      main {
+        width: calc(100% - 22px);
+        padding-top: 32px;
+      }
+
+      .silks-card {
+        flex-direction: column;
+        gap: 18px;
+        padding: 22px 14px;
+        text-align: center;
+      }
+
+      .silks {
+        width: 180px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1 class="brand">SAMMY SOSUS <span>21</span></h1>
+    <a class="back-link" href="home.html">
+      &larr; Back to home
+    </a>
+  </header>
+
+  <main>
+    <h2>Charity</h2>
+
+    <p class="subtitle">
+      2026 Season of Giving League Charity Event
+    </p>
+
+    <section class="silks-card">
+      <svg class="silks" viewBox="0 0 240 250" role="img"
+        aria-label="Jockey cap and racing silks, number 21">
+        <defs>
+          <pattern id="diamonds" width="30" height="40" x="105" y="92"
+            patternUnits="userSpaceOnUse">
+            <rect width="30" height="40" fill="#FFFFFF" />
+            <path d="M15 0 L30 20 L15 40 L0 20 Z" fill="#CC3433" />
+          </pattern>
+          <clipPath id="cap-shape">
+            <path d="M82 58 Q82 12 120 12 Q158 12 158 58 Z" />
+          </clipPath>
+        </defs>
+
+        <!-- Cap -->
+        <g clip-path="url(#cap-shape)">
+          <rect x="80" y="10" width="80" height="50" fill="#CC3433" />
+          <path d="M107 60 Q107 26 120 10 Q133 26 133 60 Z" fill="#FFFFFF" />
+        </g>
+        <path d="M82 58 Q82 12 120 12 Q158 12 158 58 Z"
+          fill="none" stroke="#FFFFFF" stroke-width="3" />
+        <path d="M78 58 H158 Q186 60 190 70 Q160 66 78 68 Z"
+          fill="#071D4F" stroke="#FFFFFF" stroke-width="3"
+          stroke-linejoin="round" />
+        <circle cx="120" cy="10" r="5" fill="#FFFFFF" />
+
+        <!-- Sleeves -->
+        <g stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round">
+          <path d="M78 98 L48 112 L14 190 L42 204 L74 150 Z" fill="#CC3433" />
+          <path d="M162 98 L192 112 L226 190 L198 204 L166 150 Z" fill="#CC3433" />
+        </g>
+        <g stroke="#FFFFFF" stroke-width="10">
+          <path d="M38 135 L68 151" />
+          <path d="M26 163 L54 178" />
+          <path d="M202 135 L172 151" />
+          <path d="M214 163 L186 178" />
+        </g>
+
+        <!-- Body -->
+        <path d="M78 98 L102 86 Q120 98 138 86 L162 98 L166 236 H74 Z"
+          fill="url(#diamonds)" stroke="#FFFFFF" stroke-width="3"
+          stroke-linejoin="round" />
+        <path d="M102 86 Q120 98 138 86 L134 78 H106 Z"
+          fill="#071D4F" stroke="#FFFFFF" stroke-width="3"
+          stroke-linejoin="round" />
+
+        <!-- Number cloth -->
+        <rect x="90" y="142" width="60" height="54" rx="3"
+          fill="#0E3386" stroke="#FFFFFF" stroke-width="3" />
+        <text x="120" y="185" text-anchor="middle" fill="#FFFFFF"
+          font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif"
+          font-size="42">21</text>
+      </svg>
+
+      <div>
+        <p class="raised-label">Raised by the league</p>
+        <p class="raised-amount">$211+</p>
+        <p class="raised-event">For the Permanently Disabled Jockeys Fund</p>
+      </div>
+    </section>
+
+    <div class="rail" aria-hidden="true"></div>
+
+    <section class="story">
+      <p>
+        We raised over $211 for the 2026 Season of Giving League Charity
+        Event, and all of it was for the
+        <a href="https://pdjf.org" target="_blank" rel="noopener">Permanently
+        Disabled Jockeys Fund</a> (PDJF).
+      </p>
+
+      <p>
+        The PDJF supports former jockeys whose careers were ended by
+        catastrophic on-track injuries, including paralysis and traumatic
+        brain injuries. It sends them monthly financial assistance and
+        relies on donations to do it.
+      </p>
+
+      <p>
+        Thank you to everyone in the league who chipped in.
+      </p>
+
+      <a class="donate-link" href="https://pdjf.org" target="_blank"
+        rel="noopener">Visit pdjf.org</a>
+    </section>
+
+  </main>
+
+  <footer>
+    SAMMY SOSUS &bull; 21
+  </footer>
+
+</body>
+</html>
